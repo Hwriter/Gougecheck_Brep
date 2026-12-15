@@ -1,0 +1,12 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "python.analysis.extraPaths": [
+        "./test_GGCheck",
+        "./test_path_class",
+        "./test_brep_swep",
+        "./test_brep_boom",
+        "./test_disCheck",
+        "D:\\强瑞工作\\4090Proj\\Proj\\tests\\test_filling_path\\Cut_By_Feature_Solid\\tests\\simulation_server"
+    ]
+}
